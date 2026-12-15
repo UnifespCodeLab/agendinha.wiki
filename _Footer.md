@@ -1,10 +1,10 @@
 <div align="center">
   <a href="https://github.com/UnifespCodeLab/agendinha">
-    <img src="images/agendinha-logo-cropped.png" alt="Logo Agendinha" height="40" />
+    <img src="images/agendinha-logo-cropped.png" alt="Logo Agendinha" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.codelab-unifesp.org/">
-    <img src="images/codelab-unifesp-cropped.png" alt="Logo CodeLab UNIFESP" height="50" />
+    <img src="images/codelab-unifesp-cropped.png" alt="Logo CodeLab UNIFESP" height="60" />
   </a>
 </div>
 

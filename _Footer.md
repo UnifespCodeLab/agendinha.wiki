@@ -4,7 +4,7 @@
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.codelab-unifesp.org/">
-    <img src="images/codelab-unifesp-cropped.png" alt="Logo CodeLab UNIFESP" height="60" />
+    <img src="images/codelab-unifesp-cropped.png" alt="Logo CodeLab UNIFESP" height="65" />
   </a>
 </div>
 

@@ -1,11 +1,7 @@
 <div align="center">
-  <a href="https://github.com/UnifespCodeLab/agendinha">
-    <img src="images/agendinha-logo-cropped.png" alt="Logo Agendinha" height="45" />
-  </a>
+  <a href="https://github.com/UnifespCodeLab/agendinha"><img src="images/agendinha-logo-cropped.png" alt="Logo Agendinha" height="45" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.codelab-unifesp.org/">
-    <img src="images/codelab-unifesp-cropped.png" alt="Logo CodeLab UNIFESP" height="65" />
-  </a>
+  <a href="https://www.codelab-unifesp.org/"><img src="images/codelab-unifesp-cropped.png" alt="Logo CodeLab UNIFESP" height="65" /></a>
 </div>
 
 <p align="center">
